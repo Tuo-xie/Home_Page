@@ -1,18 +1,23 @@
 {
-    "name": "Tuo-xie",
-    "title": "Homepage",
     "github_url": "https://github.com/Tuo-xie",
-    "bio": "",
-    "avatar_url": "",
-    "contact": {},
-    "tech_stack": ["Python", "Git", "GitHub", "Markdown", "MCP"],
-    "projects": [],
-    "project_count": 6,
-    "site_settings": {
-        "theme": "auto",
-        "background_image": "",
-        "show_tech_stack": true,
-        "show_projects": true,
-        "show_contact": true
+    "dark_mode": "auto",
+    "theme": "auto",
+    "name": "Tuo-xie",
+    "bio": "Open source learner building RailTerms-MCP.",
+    "avatar_url": "https://github.com/Tuo-xie.png",
+    "background_image": "background.jpg",
+    "introduction_file": "Introduction.md",
+    "theme_colors": {
+        "primary": "#2196F3",
+        "secondary": "#FF5722",
+        "accent": "#4CAF50"
+    },
+    "background": {
+        "image": "background.jpg",
+        "blur": 4,
+        "overlay_opacity": 0.1
+    },
+    "contact": {
+        "email": ""
     }
 }

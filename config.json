@@ -1,13 +1,12 @@
 {
     "github_url": "https://github.com/Tuo-xie",
     "dark_mode": "auto",
-    "theme": "auto",
     "name": "Tuo-xie",
     "bio": "Open source learner building RailTerms-MCP.",
     "avatar_url": "https://github.com/Tuo-xie.png",
     "background_image": "background.jpg",
     "introduction_file": "Introduction.md",
-    "theme_colors": {
+    "theme": {
         "primary": "#2196F3",
         "secondary": "#FF5722",
         "accent": "#4CAF50"

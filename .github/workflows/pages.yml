@@ -27,7 +27,7 @@ jobs:
       - name: Build static page
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python build_static.py
+        run: cp default/background.jpg background.jpg && python build_static.py
       - name: Prepare site
         run: |
           mkdir -p _site
